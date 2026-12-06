@@ -65,8 +65,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>🗄️ Databases & Data</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="48" alt="MongoDB" />
   <img src="https://cdn.simpleicons.org/oracle/F80000" height="48" alt="Oracle" />
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="48" alt="PostgreSQL" />
   <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="Microsoft SQL Server" />
   
   **Specialisation:** MongoDB (NoSQL), Oracle, PostgreSQL, SQL Server
