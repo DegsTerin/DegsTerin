@@ -165,7 +165,7 @@ The projects below highlight application development, data retrieval, infrastruc
       <div align="center">
         <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/main/web/ITNotifier.Web/public/pwa-512x512.png" width="112" alt="IT-Notifier Progressive Web App icon" />
         <p><sub>Published Progressive Web App · live backend integration in development</sub></p>
-        <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/docs/add-project-screenshots/docs/assets/IT-Notifier.png" width="100%" alt="IT-Notifier dashboard screenshot" />
+        <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/main/docs/assets/IT-Notifier.png" width="100%" alt="IT-Notifier dashboard screenshot" />
       </div>
       <p align="center">
         PWA-first infrastructure notification client for Windows, iOS, Android and desktop browsers. The published interface is available; monitoring API integration, persistent incidents and push delivery remain in development.
