@@ -65,17 +65,13 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>🗄️ Databases & Data</b></summary>
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="https://cdn.simpleicons.org/mongodb/47A248" height="40" alt="MongoDB icon" /><br /><b>MongoDB</b></td>
-      <td align="center"><img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="MySQL icon" /><br /><b>MySQL</b></td>
-      <td align="center"><img src="https://cdn.simpleicons.org/oracle/F80000" height="40" alt="Oracle icon" /><br /><b>Oracle</b></td>
-      <td align="center"><img src="https://cdn.simpleicons.org/postgresql/4169E1" height="40" alt="PostgreSQL icon" /><br /><b>PostgreSQL</b></td>
-      <td align="center"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="40" alt="Microsoft SQL Server icon" /><br /><b>Microsoft SQL Server</b></td>
-    </tr>
-  </table>
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="48" alt="MongoDB" />
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="48" alt="MySQL" />
+  <img src="https://cdn.simpleicons.org/oracle/F80000" height="48" alt="Oracle" />
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="48" alt="PostgreSQL" />
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="Microsoft SQL Server" />
   
-  **Specialisation:** NoSQL, relational database design, administration and optimisation
+  **Specialisation:** MongoDB (NoSQL), MySQL, Oracle, PostgreSQL, Microsoft SQL Server
 </div>
 </details>
 
