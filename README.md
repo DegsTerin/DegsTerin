@@ -35,9 +35,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>🎨 Frontend Development</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,typescript&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=css,html,js,react,typescript&theme=dark" />
   
-  **Specialisation:** TypeScript, React, Modern UI/UX Implementation
+  **Specialisation:** CSS, HTML, JavaScript, React, TypeScript, UI/UX Implementation
 </div>
 </details>
 
@@ -45,9 +45,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>⚙️ Backend & Services</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,nodejs,python&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,js,nodejs,py&theme=dark" />
   
-  **Specialisation:** C#, .NET, ASP.NET Core, JavaScript, Node.js, Python, Microservices, REST APIs, WebSockets
+  **Specialisation:** ASP.NET Core / .NET, C#, JavaScript, Microservices, Node.js, Python, REST APIs, WebSockets
 </div>
 </details>
 
@@ -65,9 +65,11 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>🗄️ Databases & Data</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
+  <img src="https://cdn.simpleicons.org/oracle/F80000" height="48" alt="Oracle" />
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="Microsoft SQL Server" />
   
-  **Specialisation:** Oracle, PostgreSQL, SQL Server, NoSQL Solutions
+  **Specialisation:** MongoDB (NoSQL), Oracle, PostgreSQL, SQL Server
 </div>
 </details>
 
@@ -75,9 +77,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>☁️ Infrastructure & DevOps</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,docker,ansible,prometheus,grafana&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ansible,docker,githubactions,grafana,linux,powershell,prometheus,windows&theme=dark" />
   
-  **Specialisation:** Linux and Windows administration, PowerShell automation, Ansible, Docker, CI/CD, Prometheus and Grafana
+  **Specialisation:** Ansible, Docker, GitHub Actions, Grafana, Linux, PowerShell, Prometheus, Windows
 </div>
 </details>
 
@@ -85,10 +87,10 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>🔐 Enterprise Systems</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=apple,linux,windows&theme=dark" /> 
+  <img src="https://skillicons.dev/icons?i=apple,linux,windows&theme=dark" />
   
-  **Specialisation:** Infrastructure Management, System Administration, IT Operations
-    
+  **Platforms:** Apple, Linux, Windows  
+  **Focus:** Infrastructure Management, IT Operations, System Administration
 </div>
 </details>
 
