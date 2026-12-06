@@ -67,9 +67,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <div align="center">
   <img src="https://cdn.simpleicons.org/mongodb/47A248" height="48" alt="MongoDB" />
   <img src="https://cdn.simpleicons.org/mysql/4479A1" height="48" alt="MySQL" />
-  <img src="https://cdn.simpleicons.org/oracle/F80000" height="48" alt="Oracle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oracle/oracle-original.svg" height="48" alt="Oracle" />
   <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="48" alt="PostgreSQL" />
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="Microsoft SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="Microsoft SQL Server" />
   
   **Specialisation:** MongoDB (NoSQL), MySQL, Oracle, PostgreSQL, Microsoft SQL Server
 </div>
