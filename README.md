@@ -45,9 +45,19 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>⚙️ Backend & Services</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,nodejs,python,powershell&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,nodejs,python&theme=dark" />
   
   **Specialisation:** C#, .NET, ASP.NET Core, JavaScript, Node.js, Python, Microservices, REST APIs, WebSockets
+</div>
+</details>
+
+<details open>
+<summary><b>💻 Systems & Embedded Development</b></summary>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" />
+  
+  **Specialisation:** C++, Embedded Development, Hardware Integration
 </div>
 </details>
 
@@ -65,9 +75,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>☁️ Infrastructure & DevOps</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows,docker,ansible,prometheus,grafana&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,docker,ansible,prometheus,grafana&theme=dark" />
   
-  **Specialisation:** Linux and Windows administration, Ansible, Docker, CI/CD, Prometheus and Grafana
+  **Specialisation:** Linux and Windows administration, PowerShell automation, Ansible, Docker, CI/CD, Prometheus and Grafana
 </div>
 </details>
 
