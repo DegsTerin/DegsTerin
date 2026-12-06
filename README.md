@@ -14,20 +14,18 @@
 
 ## 💼 Professional Summary
 
-Versatile **IT Analyst and Full Stack Developer** with a proven track record in building scalable solutions across **mission-critical environments**. Specialising in **backend architecture**, **database optimisation**, and **infrastructure automation**. 
+IT Analyst and Full Stack Developer with experience across enterprise infrastructure, system administration, databases and software development. I combine operational knowledge with hands-on engineering to build secure, maintainable applications and automation.
 
-With **years of hands-on experience** in enterprise IT, I've transformed complex technical challenges into elegant, performant solutions. My expertise spans the entire technology stack—from cloud infrastructure to database design, and from backend APIs to modern frontend applications.
+**🎯 Areas of Focus:**
+- 🏗️ **Infrastructure & Operations** — Linux, Windows, networking and enterprise environments
+- ⚙️ **Software Engineering** — Backend services, REST APIs and modern web applications
+- 🗄️ **Databases & Data** — Database design, administration, optimisation and integration
+- 🔐 **Security & Reliability** — Secure development practices, observability and resilient systems
+- 🚀 **Automation & DevOps** — Scripting, deployment workflows and infrastructure automation
 
-**🎯 What I Bring:**
-- 🏗️ **Enterprise Architecture** — Designing scalable, resilient systems
-- 🔐 **Security & Performance** — Implementing best practices in critical environments  
-- 🚀 **Full Stack Mastery** — End-to-end solution development
-- ⚡ **Automation & DevOps** — Streamlining deployments and infrastructure management
-- 📊 **Data Excellence** — Database design, optimisation, and administration
+> _I focus on practical engineering: understanding the problem, designing a reliable solution and validating the result._
 
-> _"I don't just write code; I architect solutions that solve real-world problems and deliver measurable value."_
-
-> _"Technology is not just about code, it's about solving real problems and creating value."_
+---
 
 ---
 
@@ -37,7 +35,7 @@ With **years of hands-on experience** in enterprise IT, I've transformed complex
 <summary><b>🎨 Frontend Development</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=css,html,react,typescript&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,typescript&theme=dark" />
   
   **Specialisation:** TypeScript, React, Modern UI/UX Implementation
 </div>
@@ -47,7 +45,7 @@ With **years of hands-on experience** in enterprise IT, I've transformed complex
 <summary><b>⚙️ Backend & Services</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,nodejs,python&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,nodejs,python,powershell&theme=dark" />
   
   **Specialisation:** C#, .NET, ASP.NET Core, JavaScript, Node.js, Python, Microservices, REST APIs, WebSockets
 </div>
@@ -67,9 +65,9 @@ With **years of hands-on experience** in enterprise IT, I've transformed complex
 <summary><b>☁️ Infrastructure & DevOps</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,windows,docker,ansible,prometheus,grafana&theme=dark" />
   
-  **Specialisation:** CI/CD Pipelines, Cloud Architecture, Containerisation, Server Admin
+  **Specialisation:** Linux and Windows administration, Ansible, Docker, CI/CD, Prometheus and Grafana
 </div>
 </details>
 
@@ -105,106 +103,116 @@ With **years of hands-on experience** in enterprise IT, I've transformed complex
 
 ## 🏆 Featured Projects
 
+The projects below highlight application development, data retrieval, infrastructure monitoring, Windows automation, e-commerce and embedded systems.
+
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center">📋 Shift-Flow</h3>
       <div align="center">
-        <img src="https://raw.githubusercontent.com/DegsTerin/Shift-Flow/main/docs/assets/shift-flow-demo.gif" width="100%" alt="Shift-Flow operations workspace with synthetic data" />
+        <a href="https://shift-flow-degsterin.onrender.com/">
+          <img src="https://raw.githubusercontent.com/DegsTerin/Shift-Flow/main/docs/assets/shift-flow-demo.gif" width="100%" alt="Recorded Shift-Flow walkthrough showing the operations dashboard and activity workflows" />
+        </a>
       </div>
       <p align="center">
-        Operations workspace with shifts, activities, dashboards and permission-aware administration, built with Next.js, Express and PostgreSQL.
+        Operations workspace for shifts, activities, dashboards and permission-aware administration. Built with Next.js, Express and PostgreSQL.
         <br />
-        <img src="https://img.shields.io/badge/TypeScript-React-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript and React" />
-        <img src="https://img.shields.io/badge/PostgreSQL-Prisma-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL and Prisma" />
+        <img src="https://img.shields.io/badge/Next.js-React-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js and React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
         <br />
-        <a href="https://github.com/DegsTerin/Shift-Flow"><strong>🔎 Explore Repository</strong></a>
+        <a href="https://github.com/DegsTerin/Shift-Flow"><strong>🔎 Repository</strong></a>
         ·
-        <a href="https://shift-flow-degsterin.onrender.com/"><strong>🌐 Synthetic-data Demo</strong></a>
-        <br />
-        <a href="https://github.com/DegsTerin/Shift-Flow/blob/main/prisma/users-tenant-isolation.postgres.test.mjs">🧪 PostgreSQL isolation and transaction tests</a>
+        <a href="https://shift-flow-degsterin.onrender.com/"><strong>🌐 Demo</strong></a>
       </p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center">📚 RAG-Challenge</h3>
       <div align="center">
-        <img src="https://raw.githubusercontent.com/DegsTerin/RAG-Challenge/main/docs/assets/demo/rag-challenge-grounded-answer-en-gb.png" width="100%" alt="RAG-Challenge answer with source coverage and page-level citations" />
+        <a href="https://rag-challenge-ac09.onrender.com/">
+          <img src="https://raw.githubusercontent.com/DegsTerin/RAG-Challenge/main/docs/assets/demo/rag-challenge-live-query-en-gb.gif" width="100%" alt="Recorded RAG-Challenge query with a grounded answer, evidence coverage and page-level citations" />
+        </a>
       </div>
       <p align="center">
-        .NET and React documentation assistant with verifiable citations and explicit insufficient-evidence outcomes. The public demo queries PostgreSQL documentation.
+        .NET and React documentation assistant that retrieves evidence, generates grounded answers and validates page-level citations.
         <br />
         <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
         <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React and TypeScript" />
         <br />
-        <a href="https://github.com/DegsTerin/RAG-Challenge"><strong>🔎 Explore Repository</strong></a>
+        <a href="https://github.com/DegsTerin/RAG-Challenge"><strong>🔎 Repository</strong></a>
         ·
-        <a href="https://rag-challenge-ac09.onrender.com/"><strong>🌐 Query-only Demo</strong></a>
-        <br />
-        <a href="https://github.com/DegsTerin/RAG-Challenge/blob/main/tests/RagChallenge.UnitTests/QuestionAnsweringServiceTests.cs">🧪 Citation and answer-policy tests</a>
+        <a href="https://rag-challenge-ac09.onrender.com/"><strong>🌐 Demo</strong></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3 align="center">🛡️ DB-Notifier</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">🔔 IT-Notifier</h3>
       <div align="center">
-        <img src="https://raw.githubusercontent.com/DegsTerin/DB-Notifier/main/docs/assets/db-notifier-demo.png" width="100%" alt="DB-Notifier dashboard preview with synthetic data" />
+        <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/main/web/ITNotifier.Web/public/pwa-512x512.png" width="112" alt="IT-Notifier Progressive Web App icon" />
+        <p><sub>Published Progressive Web App · live backend integration in development</sub></p>
+        <p><sub>Animated browser capture pending</sub></p>
       </div>
       <p align="center">
-        Database observability project built with .NET, WPF, React and SQLite, evolving from PgNotifier. The hosted dashboard uses synthetic data; operational integration remains in development.
+        PWA-first infrastructure notification client for Windows, iOS, Android and desktop browsers. The published interface is available; monitoring API integration, persistent incidents and push delivery remain in development.
         <br />
-        <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
-        <img src="https://img.shields.io/badge/WPF-React-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF and React" />
+        <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React and TypeScript" />
+        <img src="https://img.shields.io/badge/PWA-GitHub%20Pages-222222?style=flat-square&logo=pwa&logoColor=white" alt="Progressive Web App hosted on GitHub Pages" />
         <br />
-        <a href="https://github.com/DegsTerin/DB-Notifier"><strong>🔎 Explore Repository</strong></a>
+        <a href="https://github.com/DegsTerin/IT-Notifier"><strong>🔎 Repository</strong></a>
         ·
-        <a href="https://db-notifier-demo.onrender.com/"><strong>🌐 Synthetic Dashboard Preview</strong></a>
-        <br />
-        <a href="https://github.com/DegsTerin/DB-Notifier/blob/main/tests/DBNotifier.UnitTests/AgentObservationOutboxTests.cs">🧪 Atomic persistence and concurrency tests</a>
+        <a href="https://degsterin.github.io/IT-Notifier/"><strong>🌐 Open PWA</strong></a>
       </p>
     </td>
-    <td width="50%">
-      <h3 align="center">📊 Interactive Data Analytics</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">🔐 PasswordAssistant</h3>
       <div align="center">
-        <img src="https://github.com/user-attachments/assets/1d42bc76-0ea1-4676-80c9-0c964724a8e3" width="100%" alt="Interactive Data Analytics dashboard" />
+        <img src="https://img.shields.io/badge/PowerShell-7-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell 7" />
+        <p><sub>Windows terminal application · real execution capture pending</sub></p>
       </div>
       <p align="center">
-        Streamlit dashboard for exploring IT salary data through interactive filters, KPIs and Plotly visualisations.
+        Windows credential automation utility with a terminal-based workflow, Windows Credential Manager storage, numbered credential selection and global keyboard shortcuts.
         <br />
-        <img src="https://img.shields.io/badge/Python-Analytics-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python analytics" />
-        <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit dashboard" />
+        <img src="https://img.shields.io/badge/Windows-Credential%20Manager-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows Credential Manager" />
+        <img src="https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell automation" />
         <br />
-        <a href="https://github.com/DegsTerin/Interactive-Data-Analytics"><strong>🔎 Explore Repository</strong></a>
+        <a href="https://github.com/DegsTerin/PasswordAssistant"><strong>🔎 Repository</strong></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center">🏛️ Theotimus</h3>
       <div align="center">
-        <img src="https://github.com/DegsTerin/Theotimus/blob/main/assets/theotimus.onrender.com_index3.png?raw=true" width="100%" alt="Theotimus" />
+        <img src="https://raw.githubusercontent.com/DegsTerin/Theotimus/main/assets/theotimus.onrender.com_index3.png" width="100%" alt="Theotimus bilingual e-commerce storefront screenshot" />
+        <p><sub>Existing storefront screenshot · animated browser capture pending</sub></p>
       </div>
       <p align="center">
-        Bilingual e-commerce platform built with Node.js, Express, PostgreSQL and Stripe, with Playwright coverage for critical purchase flows.
+        Bilingual e-commerce platform for religious articles, with a responsive storefront, Stripe checkout, PostgreSQL order persistence and transactional email.
         <br />
         <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js and Express" />
         <img src="https://img.shields.io/badge/PostgreSQL-Stripe-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL and Stripe" />
         <br />
-        <a href="https://github.com/DegsTerin/Theotimus"><strong>🔎 Explore Repository</strong></a>
+        <a href="https://github.com/DegsTerin/Theotimus"><strong>🔎 Repository</strong></a>
       </p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center">🎮 Maths Quiz Game</h3>
       <div align="center">
-        <img src="https://github.com/DegsTerin/Maths_Quiz_Game/blob/main/simulation/wokwi.png?raw=true" width="100%" alt="Arduino Maths Quiz Game simulation" />
+        <a href="https://degsterin.github.io/Maths-Quiz-Game/">
+          <img src="https://raw.githubusercontent.com/DegsTerin/Maths-Quiz-Game/main/assets/media/demonstration.gif" width="100%" alt="Animated Maths Quiz Game demonstration showing the browser game in operation" />
+        </a>
       </div>
       <p align="center">
-        Embedded Arduino game with adaptive difficulty, LCD scoring, TM1637 displays and responsive LED feedback.
+        Interactive browser game and Arduino build with four arithmetic operations, three difficulty levels, multiple-choice answers and score tracking.
         <br />
+        <img src="https://img.shields.io/badge/JavaScript-Browser%20Game-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript browser game" />
         <img src="https://img.shields.io/badge/Arduino-Embedded-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino embedded project" />
         <img src="https://img.shields.io/badge/C%2B%2B-Hardware-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ hardware project" />
         <br />
-        <a href="https://github.com/DegsTerin/Maths_Quiz_Game"><strong>🔎 Explore Repository</strong></a>
+        <a href="https://github.com/DegsTerin/Maths-Quiz-Game"><strong>🔎 Repository</strong></a>
+        ·
+        <a href="https://degsterin.github.io/Maths-Quiz-Game/"><strong>🌐 Play online</strong></a>
       </p>
     </td>
   </tr>
