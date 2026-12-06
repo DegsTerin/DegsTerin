@@ -79,9 +79,9 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <summary><b>☁️ Infrastructure & DevOps</b></summary>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ansible,docker,githubactions,grafana,linux,powershell,prometheus,windows&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ansible,docker,githubactions,grafana,linux,powershell,prometheus,terraform,windows&theme=dark" />
   
-  **Specialisation:** Ansible, Docker, GitHub Actions, Grafana, Linux, PowerShell, Prometheus, Windows
+  **Specialisation:** Ansible, Docker, GitHub Actions, Grafana, Linux, PowerShell, Prometheus, Terraform, Windows
 </div>
 </details>
 
