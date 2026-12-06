@@ -162,20 +162,23 @@ The projects below highlight application development, data retrieval, infrastruc
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🔔 IT-Notifier</h3>
-      <div align="center">
-        <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/main/web/ITNotifier.Web/public/pwa-512x512.png" width="112" alt="IT-Notifier Progressive Web App icon" />
-        <p><sub>Published Progressive Web App · live backend integration in development</sub></p>
-        <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/main/docs/assets/IT-Notifier.png" width="100%" alt="IT-Notifier dashboard screenshot" />
-      </div>
       <p align="center">
-        PWA-first infrastructure notification client for Windows, iOS, Android and desktop browsers. The published interface is available; monitoring API integration, persistent incidents and push delivery remain in development.
+        <a href="https://degsterin.github.io/IT-Notifier/">
+          <img src="https://raw.githubusercontent.com/DegsTerin/IT-Notifier/main/docs/assets/IT-Notifier.png" width="100%" alt="IT-Notifier dashboard preview" />
+        </a>
+        <br />
+        <img src="https://img.shields.io/badge/PWA-Published-2E8B57?style=flat-square&logo=pwa&logoColor=white" alt="Progressive Web App published" />
+        <img src="https://img.shields.io/badge/Backend-In%20Development-D97706?style=flat-square" alt="Backend integration in development" />
+      </p>
+      <p align="center">
+        Cross-platform infrastructure notification client for Windows, iOS, Android and desktop browsers. Monitoring API integration, persistent incidents and push delivery are in development.
         <br />
         <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React and TypeScript" />
-        <img src="https://img.shields.io/badge/PWA-GitHub%20Pages-222222?style=flat-square&logo=pwa&logoColor=white" alt="Progressive Web App hosted on GitHub Pages" />
+        <img src="https://img.shields.io/badge/GitHub%20Pages-Hosting-222222?style=flat-square&logo=githubpages&logoColor=white" alt="Hosted on GitHub Pages" />
         <br />
-        <a href="https://github.com/DegsTerin/IT-Notifier"><strong>🔎 Repository</strong></a>
+        <a href="https://github.com/DegsTerin/IT-Notifier"><strong>Repository</strong></a>
         ·
-        <a href="https://degsterin.github.io/IT-Notifier/"><strong>🌐 Open PWA</strong></a>
+        <a href="https://degsterin.github.io/IT-Notifier/"><strong>Open app</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
