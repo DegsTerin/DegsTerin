@@ -1,10 +1,10 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=40&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Welcome!;I'm+DegsTerin;Full+Stack+Developer;"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=40&center=true&vCenter=true&width=560&height=70&duration=4000&lines=Welcome!;I'm+DegsTerin;Full+Stack+Developer;"/>
 </h1>
 
 <div align="center">
   
-  [![Email](https://img.shields.io/badge/Email--red)](https://github.com/DegsTerin)
+  [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/DegsTerin)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn--green)](https://www.linkedin.com/in/brunnaraujo/)
   [![Sponsor](https://img.shields.io/badge/Sponsor--blue?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/DegsTerin)
 
@@ -194,6 +194,8 @@ The projects below highlight application development, data retrieval, infrastruc
         <img src="https://img.shields.io/badge/PostgreSQL-Stripe-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL and Stripe" />
         <br />
         <a href="https://github.com/DegsTerin/Theotimus"><strong>🔎 Repository</strong></a>
+        ·
+        <a href="https://theotimus.onrender.com/"><strong>🌐 Storefront</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -220,9 +222,9 @@ The projects below highlight application development, data retrieval, infrastruc
 
 ---
 
-<div align="center" size="100px">
+<div align="center">
   <sub>Made with 💻 and dedication by <a href="https://github.com/DegsTerin">DegsTerin</a>
 
-[![GitHub](https://img.shields.io/github/followers/DegsTerin?label=follow&style=social)](github.com/DegsTerin)</sub>
+[![GitHub](https://img.shields.io/github/followers/DegsTerin?label=follow&style=social)](https://github.com/DegsTerin)</sub>
 
 </div>
