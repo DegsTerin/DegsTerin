@@ -91,8 +91,8 @@ IT Analyst and Full Stack Developer with experience across enterprise infrastruc
 <div align="center">
   <img src="https://skillicons.dev/icons?i=apple,linux,windows&theme=dark" />
   
-  **Platforms:** Apple, Linux, Linux Server, Windows, Windows Server  
-  **Focus:** Infrastructure Management, IT Operations, Server Administration, System Administration
+  **Platforms:** Apple, Linux Server, Windows Server  
+  **Focus:** Infrastructure Management, IT Operations, System Administration
 </div>
 </details>
 
